@@ -3,7 +3,7 @@ Welcome to the deltacode wiki!
 # Steps to cut a new release:
 run bumpversion with major, minor or patch to bump the version in:
 ```
-src/scancode/__init__.py
+src/deltacode/__init__.py
 setup.py
 ```
 Update the CHANGELOG.rst
@@ -38,5 +38,5 @@ Then build and publish the released wheel on Pypi. For this you need your own Py
 
 Build a .whl with `python setup.py bdist_wheel`
 Run twine with `twine upload dist/<path to the built wheel>`
-Once uploaded check the published release at https://pypi.python.org/pypi/scancode-toolkit/
-Then create a new fresh local virtualenv and test the wheel installation with: `pip install scancode-toolkit`
+Once uploaded check the published release at https://pypi.python.org/pypi/deltacode/
+Then create a new fresh local virtualenv and test the wheel installation with: `pip install deltacode`
