@@ -5,6 +5,7 @@ run bumpversion with major, minor or patch to bump the version in:
 ```
 src/deltacode/__init__.py
 setup.py
+deltacode.ABOUT
 ```
 Update the CHANGELOG.rst
 commit changes and push changes to develop:
