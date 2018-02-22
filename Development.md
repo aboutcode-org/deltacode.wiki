@@ -14,7 +14,7 @@ When source or tests need data files, we store these in a `data` subdirectory.
 We use PEP8 conventions with a relaxed line length that can be up to 90'ish characters long when needed
 to keep the code clear and readable.
 
-We store pre-built __bundled__ native binaries in `bin/` sub-directories of each `src/` packages. These binaries are organized by OS and architecture. This ensure that ScanCode works out of the box either using a checkout or a download, without needing a compiler and toolchain to be installed. The corresponding source code for the pre-built binaries are store in a separate repository at https://github.com/nexB/scancode-thirdparty-src
+We store pre-built __bundled__ native binaries in `bin/` sub-directories of each `src/` packages. These binaries are organized by OS and architecture. This ensure that DeltaCode works out of the box either using a checkout or a download, without needing a compiler and toolchain to be installed. 
 
 We store __bundled__ thirdparty components and libraries in the `thirdparty` directory. Python libraries are stored as wheels, eventually pre-built if the corresponding wheel is not available in the Pypi repository.
 Some of these components may be advanced builds with bug fixes or advanced patches. 
