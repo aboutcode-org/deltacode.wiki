@@ -26,7 +26,7 @@ When finding bugs or adding new features, we add tests. See existing test code f
 ### Running tests
 DeltaCode comes with over 130 unit tests to ensure detection accuracy and stability across Linux, Windows and macOS OSes: we kinda love tests, do we?
 
-We use pytest to run the tests: call the `py.test` script to run the whole test suite. This is installed by `pytest` which is bundled with a ScanCode checkout and installed when you run `./configure`).
+We use pytest to run the tests: call the `py.test` script to run the whole test suite. This is installed by `pytest` which is bundled with a DeltaCode checkout and installed when you run `./configure`).
 
 If you are running from a fresh git clone and you run `./configure` and then `source bin/activate` the `py.test` command will be available in your path. 
 
@@ -47,7 +47,7 @@ Another useful option after a test run with some failures is to re-run only the 
 
 ### pip requirements and the configure script
 
-DeltaCode use the `configure` and `configure.bat` (and `etc/configure.py` behind the scenes) scripts to install a [virtualenv](https://virtualenv.pypa.io/en/stable/), install required packaged dependencies [as pip](https://github.com/pypa/pip) requirements and more configure tasks such that ScanCode can be installed in a self-contained way with **no network connectivity** required.
+DeltaCode use the `configure` and `configure.bat` (and `etc/configure.py` behind the scenes) scripts to install a [virtualenv](https://virtualenv.pypa.io/en/stable/), install required packaged dependencies [as pip](https://github.com/pypa/pip) requirements and more configure tasks such that DeltaCode can be installed in a self-contained way with **no network connectivity** required.
 
 ### DeltaCode requirements and third-party Python libraries
 In a somewhat unconventional way, all the required libraries are bundled aka. copied in the repo itself in the thirdparty/ directory. If DeltaCode were only a library it would not make sense. But its is first an application and having a well defined frozen set of dependent packages is important for an app.
