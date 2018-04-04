@@ -1,1 +1,1 @@
-Welcome to the deltacode wiki!
+Welcome to the DeltaCode wiki!
