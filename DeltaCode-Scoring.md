@@ -72,4 +72,6 @@ Certain file-level changes involving the license-related information in a Delta 
 
 As noted above in [Basic Scoring](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#basic-scoring), from a license/copyright compliance perspective, the three least significant Delta categories are `moved`, `removed` and `unmodified`.  
 
-In the current version of DeltaCode, each of these three categories is assigned a score of 0, with no options to increase that score depending on the content of the Delta object.  However, it is possible that both `moved` and `removed` will be assigned some non-zero score in a future version.  In particular, `removed` could be significant from a compliance viewpoint where, for example, the removal of a file results in the removal of a Commercial/Copyleft license obligation.
+In the current version of DeltaCode, each of these three categories is assigned a score of 0, with no options to increase that score depending on the content of the Delta object.  
+
+However, it is possible that both `moved` and `removed` will be assigned some non-zero score in a future version.  In particular, `removed` could be significant from a compliance viewpoint where, for example, the removal of a file results in the removal of a Commercial/Copyleft license obligation.
