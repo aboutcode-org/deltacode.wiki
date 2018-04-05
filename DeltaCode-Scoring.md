@@ -4,23 +4,21 @@
 
 A Delta object represents the file-level comparison (i.e., the "delta") of two codebases, typically two versions of the same codebase, using ScanCode-generated `JSON` output files as input for the comparison process.  
 
-Depending on how the user constructs the command-line input, DeltaCode's naming convention treats one codebase as the "new" codebase and the other as the "old" codebase:
+Based on how the user constructs the command-line input, DeltaCode's naming convention treats one codebase as the "new" codebase and the other as the "old" codebase:
 ```
 deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 ```
 
 ### Basic Scoring
 
-A DeltaCode codebase comparison produces a collection of file-level Delta objects.  Each object is identified as belonging to one of the five primary categories listed below, and some objects may also fall into certain license- and/or copyright-related subcategories.  Each category has an associated score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.
+A DeltaCode codebase comparison produces a collection of file-level Delta objects.  Depending on the nature of the file-level change between the two codebases, each Delta object is characterized as belonging to one of the categories listed below.  (Delta objects characterized as `added` or `modified` may also fall into certain license- and/or copyright-related subcategories.)
 
-In descending order of importance, the categories are:
-* `added`: A file has been added to the `new` codebase`.
-  * The inclusion of license and/or copyright information in an `added` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.
-* `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.
-  * Certain changes to the license and/or copyright information in a `modified` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.
-* `moved`: The file is contained in both the `new` and `old` codebase and has not been modified but has been moved.
-* `removed`: A file has been removed from the `old` codebase.
-* `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
+Each category has an associated score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.  In descending order of importance, the categories are:
+1. `added`: A file has been added to the `new` codebase.  The inclusion of license and/or copyright information in an `added` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.
+2. `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.  Certain changes to the license and/or copyright information in a `modified` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.
+3. `moved`: The file is contained in both the `new` and `old` codebase and has not been modified but has been moved.
+4. `removed`: A file has been removed from the `old` codebase.
+5. `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
 
 ### Delta Object Fields and Values
 
