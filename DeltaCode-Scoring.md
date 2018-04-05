@@ -7,7 +7,7 @@ deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 
 A DeltaCode codebase comparison results in a collection of Delta objects.  Each Delta object includes the following fields and values:
 
-1. `factors`: A string representing the factors that characterize the file-level comparison and resulting score, e.g., 
+1. `factors`: One or more strings representing the factors that characterize the file-level comparison and resulting score, e.g., 
 ```
       "factors": [
         "added",
@@ -16,8 +16,10 @@ A DeltaCode codebase comparison results in a collection of Delta objects.  Each 
       ],
 ```
 2. `score`: A number representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
-3. `new`: The ScanCode-based file attributes for the codebase designated by the user as `new`.
-4. `old`: The ScanCode-based file attributes for the codebase designated by the user as `old`.
+3. `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file (if any)* in the codebase designated by the user as `new`.
+4. `old`: The ScanCode-based file attributes for the file (if any)* in the codebase designated by the user as `old`.
+___
+* Each Delta object will always have a `new` or an `old` file and often will have both.
 
 ## License Additions and Changes
 
