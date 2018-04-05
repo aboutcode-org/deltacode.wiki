@@ -11,7 +11,7 @@ deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 
 ### Basic Scoring
 
-A DeltaCode codebase comparison produces a collection of file-level Delta objects.  For purposes of assigning a score to the Delta object, an object can be characterized as follows (in descending order of importance):
+A DeltaCode codebase comparison produces a collection of file-level Delta objects.  For purposes of assigning a score to the Delta object, an object is characterized as one of the five categories listed below (in descending order of importance).  Each of these categories is assigned a score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.
 * `added`: A file has been added to the `new` codebase`.
   * The inclusion of license and/or copyright information in an `added` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.
 * `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.
@@ -19,8 +19,6 @@ A DeltaCode codebase comparison produces a collection of file-level Delta object
 * `moved`: The file is contained in both the `new` and `old` codebase and has not been modified but has been moved.
 * `removed`: A file has been removed from the `old` codebase.
 * `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
-
-As discussed below, each of these categories is assigned a score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.
 
 ### Delta Object Fields and Values
 
