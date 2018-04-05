@@ -38,7 +38,7 @@ Each Delta object includes the following fields and values:
 * `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file in the codebase designated by the user as `new`.
 * `old`: The ScanCode-based file attributes for the file in the codebase designated by the user as `old`.
 
-Note that an `added` Delta object will have a `new` file but no `old` file, while a `removed` Delta object will have an `old` file but not a `new` file.  In each case, the value for the missing file will be `null`.
+Note that an `added` Delta object will have a `new` file but no `old` file, while a `removed` Delta object will have an `old` file but not a `new` file.  In each case, the `new` and `old` keys will be present but the value for the missing file will be `null`.
 
 ## License Additions and Changes
 
