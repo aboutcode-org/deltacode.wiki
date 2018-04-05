@@ -13,7 +13,7 @@ deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 
 ### Basic Scoring
 
-A DeltaCode codebase comparison produces a collection of file-level Delta objects, which can be characterized as follows for purposes of assigning a score to the Delta object:
+A DeltaCode codebase comparison produces a collection of file-level Delta objects.  For purposes of assigning a score to the Delta object, an object can be characterized as follows:
 * `added`: A file has been added to the `new` codebase`.
   * The inclusion of license and/or copyright information in an `added` Delta will increase the object's score.  See below.
 * `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.
