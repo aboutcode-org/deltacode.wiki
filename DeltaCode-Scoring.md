@@ -18,8 +18,9 @@ A DeltaCode codebase comparison results in a collection of Delta objects.  Each 
 2. `score`: A number representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
 3. `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file (if any)* in the codebase designated by the user as `new`.
 4. `old`: The ScanCode-based file attributes for the file (if any)* in the codebase designated by the user as `old`.
-___
-* Each Delta object will always have a `new` or an `old` file and often will have both.
+
+Each Delta object will always have a `new` or an `old` file and often will have both.  For example:
+* If a file has been added to the `new` codebase, the Delta object will contain the file attributes for the `new` file.  However, since the file has been added, and there is therefore no corresponding file in the `old` codebase, the Delta object's value for the `old` file will be `null`.
 
 ## License Additions and Changes
 
