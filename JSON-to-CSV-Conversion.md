@@ -2,4 +2,6 @@ The default output for a DeltaCode codebase comparison is JSON.  If the `-j` or 
 
 `deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] -j [path to the JSON output file]`
 
-We have also created an easy-to-use script for users who want to convert their JSON output to CSV format.
+We have also created an easy-to-use script for users who want to convert their JSON output to CSV format.  Located at `etc/scripts/json2csv.py`, the conversion can be run with this command template:
+
+`python etc/scripts/json2csv.py [path to the JSON input file] [path to the CSV output file]`
