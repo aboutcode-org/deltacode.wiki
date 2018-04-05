@@ -21,21 +21,12 @@ A DeltaCode codebase comparison results in a collection of Delta objects.  Each 
 
 ## License Additions and Changes
 
-xxx:
-
-1.  aaaaa
-2.  bbb
+[Coming . . .]
 
 ## Copyright Holder Additions and Changes
 
-xxx:
-
-1.  aaaaa
-2.  bbb
+[Coming . . .]
 
 ## Moved, Removed and Unmodified
 
-xxx:
-
-1.  aaaaa
-2.  bbb
+[Coming . . .]
