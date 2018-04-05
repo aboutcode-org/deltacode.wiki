@@ -16,7 +16,7 @@ A DeltaCode codebase comparison produces a collection of file-level Delta object
 In descending order of importance, the categories are:
 1. `added`: A file has been added to the `new` codebase.  
 2. `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.  
-3. `moved`: The file is contained in both the `new` and `old` codebase and has not been modified but has been moved.
+3. `moved`: The file is contained in both the `new` and `old` codebase and has been moved but not modified.
 4. `removed`: A file has been removed from the `old` codebase.
 5. `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
 
@@ -54,14 +54,19 @@ Certain file-level changes involving the license-related information in a Delta 
     * 'Proprietary Free'
 
 * A `modified` Delta object's score will be increased:
-  * If the `old` file had at least one license and the `new` file has no licenses (`factors` will include `license info removed`).
-  * If the `old` file had no licenses and the `new` file has at least one license (`factors` will include `license info added`).
-  * If both the `old` and `new` file had at least one license and the license keys are not identical (e.g., the `old` file included an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license) (`factors` will include `license change`).
+  * If the `old` file has at least one license and the `new` file has no licenses (`factors` will include `license info removed`).
+  * If the `old` file has no licenses and the `new` file has at least one license (`factors` will include `license info added`).
+  * If both the `old` file and `new` file have at least one license and the license keys are not identical (e.g., the `old` file included an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license) (`factors` will include `license change`).
   * If any of the Commercial/Copyleft license categories listed above are found in the `new` file but not in the `old` file (`factors` will include, e.g., `proprietary free added`).
 
 ## Copyright Holder Additions and Changes
 
-[coming . . .]
+* An `added` Delta object's score will be increased if the `new` file contains one or more copyright `holders` (`factors` will include `copyright info added`).
+
+* A `modified` Delta object's score will be increased:
+  * If the `old` file has at least one copyright `holder` and the `new` file has no copyright `holders` (`factors` will include `copyright info removed`).
+  * If the `old` file has no copyright `holders` and the `new` file has at least one (`factors` will include `copyright info added`).
+  * If both the `old` file and `new` file have at least one copyright `holder` and the `holders` are not identical (`factors` will include `copyright change`).
 
 ## Moved, Removed and Unmodified
 
