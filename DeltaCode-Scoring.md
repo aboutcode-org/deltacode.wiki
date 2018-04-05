@@ -26,7 +26,7 @@ The score of a Delta object characterized as `added` or `modified` may be increa
 
 Each Delta object includes the following fields and values:
 
-* `factors`: One or more strings representing the factors that characterize the file-level comparison and resulting score, e.g., 
+* `factors`: One or more strings representing the factors that characterize the file-level comparison and resulting score, e.g., in JSON format:
 ```
       "factors": [
         "added",
