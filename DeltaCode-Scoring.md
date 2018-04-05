@@ -20,7 +20,7 @@ Each category has an associated score intended to convey its potential importanc
 4. `removed`: A file has been removed from the `old` codebase.
 5. `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
 
-Delta objects characterized as `added` or `modified` may also fall into certain license- and/or copyright-related subcategories.  The inclusion of license and/or copyright information in an `added` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.  Certain changes to the license and/or copyright information in a `modified` Delta will increase the object's score.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.
+The score of a Delta object characterized as `added` or `modified` may be increased based on the detection of license- and/or copyright-related changes.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.  
 
 ### Delta Object Fields and Values
 
