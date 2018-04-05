@@ -1,6 +1,6 @@
 ## Delta Objects
 
-[Note: This is a WIP.]
+[Note: This is an early-stage WIP.]
 
 ### A File-Level Comparison of Two Codebases
 
