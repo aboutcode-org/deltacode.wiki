@@ -11,7 +11,7 @@ deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 
 ### Basic Scoring
 
-A DeltaCode codebase comparison produces a collection of file-level Delta objects.  Depending on the nature of the file-level change between the two codebases, each Delta object is characterized as belonging to one of the categories listed below.  Each category has an associated score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.  
+A DeltaCode codebase comparison produces a collection of file-level Delta objects.  Depending on the nature of the file-level change between the two codebases, each Delta object is characterized as belonging to one of the categories listed below.  Each category has an associated score intended to convey its potential importance -- from a license/copyright compliance perspective -- to a user's analysis of the changes between the `new` and `old` codebases.  
 
 In descending order of importance, the categories are:
 1. `added`: A file has been added to the `new` codebase.  
