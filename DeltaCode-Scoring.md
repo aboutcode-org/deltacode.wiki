@@ -35,12 +35,10 @@ Each Delta object includes the following fields and values:
       ],
 ```
 * `score`: A number representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
-* `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file (if any)* in the codebase designated by the user as `new`.
-* `old`: The ScanCode-based file attributes for the file (if any)* in the codebase designated by the user as `old`.
+* `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file in the codebase designated by the user as `new`.
+* `old`: The ScanCode-based file attributes for the file in the codebase designated by the user as `old`.
 
-Each Delta object will always have a `new` or an `old` file and often will have both.  For example:
-* `added` and `removed`: If a file has been added to the `new` codebase, the Delta object will contain the file attributes for the `new` file.  Since the file has been added, there is therefore no corresponding file in the `old` codebase, and the Delta object's value for the `old` file will be `null`.  Where a file has been removed from the `old` codebase, the Delta object will contain the file attributes for the `old` file and the value for the `new` file will be `null`.
-* `modified`, `moved` and `unmodified`: [coming . . .]
+Note that an `added` Delta object will have a `new` file but no `old` file, while a `removed` Delta object will have an `old` file but not a `new` file.  In each case, the value for the missing file will be `null`.
 
 ## License Additions and Changes
 
