@@ -11,7 +11,7 @@ Depending on how the user constructs the command-line input, DeltaCode's naming 
 deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 ```
 
-A DeltaCode codebase comparison results in a collection of file-level Delta objects, which can be characterized as follows:
+A DeltaCode codebase comparison produces a collection of file-level Delta objects, which can be characterized as follows:
 *  `added`: A file has been added to the `new` codebase`.
 *  `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.
 *  `moved`: The file is contained in both the `new` and `old` codebase and has not been modified but has been moved.
