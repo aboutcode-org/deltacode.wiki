@@ -1,7 +1,5 @@
 ## Delta Objects
 
-[Note: This is a WIP.]
-
 ### A File-Level Comparison of Two Codebases
 
 A Delta object represents the file-level comparison (i.e., the "delta") of two codebases, typically two versions of the same codebase, using ScanCode-generated `JSON` output files as input for the comparison process.  
