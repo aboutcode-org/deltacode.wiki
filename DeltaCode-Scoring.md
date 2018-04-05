@@ -56,7 +56,7 @@ Certain file-level changes involving the license-related information in a Delta 
 * A `modified` Delta object's score will be increased:
   * If the `old` file has at least one license and the `new` file has no licenses (`factors` will include `license info removed`).
   * If the `old` file has no licenses and the `new` file has at least one license (`factors` will include `license info added`).
-  * If both the `old` file and `new` file have at least one license and the license keys are not identical (e.g., the `old` file included an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license) (`factors` will include `license change`).
+  * If both the `old` file and `new` file have at least one license and the license keys are not identical (e.g., the `old` file includes an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license) (`factors` will include `license change`).
   * If any of the Commercial/Copyleft license categories listed above are found in the `new` file but not in the `old` file (`factors` will include, e.g., `proprietary free added`).
 
 ## Copyright Holder Additions and Changes
