@@ -42,7 +42,7 @@ Note that an `added` Delta object will have a `new` file but no `old` file, whil
 
 ## License Additions and Changes
 
-Certain file-level changes involving the license-related information in a Delta object result in an increase in the object's score.
+Certain file-level changes involving the license-related information in a Delta object will result in an increase in the object's score.
 * For an `added` Delta object, if the `new` file contains one or more licenses(`license info added`), the object's score will be increased.
 * A `modified` Delta object's score will be increased:
   * If the `old` file had at least one license and the `new` file has no licenses (`license info removed`).
