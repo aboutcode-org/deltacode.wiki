@@ -2,7 +2,7 @@
 
 A Delta object represents the file-level comparison (i.e., the "delta") of two codebases, typically two versions of the same codebase, and thus DeltaCode's naming convention treats one as the "new" codebase and the other as the "old" codebase.  DeltaCode treats the codebase command-line inputs as `new` and `old` depending on how the user constructs the command, e.g.
 ```
-deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [additional options]
+deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase]
 ```
 
 A DeltaCode codebase comparison results in a collection of Delta objects, each of which includes the following fields and values:
