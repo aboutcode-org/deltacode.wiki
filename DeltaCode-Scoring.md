@@ -20,7 +20,7 @@ A DeltaCode codebase comparison produces a collection of file-level Delta object
 * `removed`: A file has been removed from the `old` codebase.
 * `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
 
-As discussed below, each of these categories is assigned a score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.  Where the Delta object is `added` or `modified`
+As discussed below, each of these categories is assigned a score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.
 
 ### Delta Object Fields and Values
 
