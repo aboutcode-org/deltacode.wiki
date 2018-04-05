@@ -44,8 +44,8 @@ Note that an `added` Delta object will have a `new` file but no `old` file, whil
 
 Certain file-level changes involving the license-related information in a Delta object will result in an increase in the object's score.
 * An `added` Delta object's score will be increased:
-  * If the `new` file contains one or more licenses (`license info added` will be added to the `factors` field).
-  * If the the `new` file contains any of the following license categories (the category, in lower case, and `added` will be added to the `factors` field):
+  * If the `new` file contains one or more licenses (`factors` will include `license info added`).
+  * If the the `new` file contains any of the following license categories (`factors` will include, e.g., `copyleft added`):
     * 'Commercial'
     * 'Copyleft'
     * 'Copyleft Limited'
@@ -54,10 +54,10 @@ Certain file-level changes involving the license-related information in a Delta 
     * 'Proprietary Free'
 
 * A `modified` Delta object's score will be increased:
-  * If the `old` file had at least one license and the `new` file has no licenses (`license info removed` will be added to the `factors` field).
-  * If the `old` file had no licenses and the `new` file has at least one license (`license info added` will be added to the `factors` field).
-  * If both the `old` and `new` file had at least one license and the license keys are not identical (e.g., the `old` file included an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license) (`license change` will be added to the `factors` field).
-  * If the `old` file does not contain, but the `new` file contains, any of the Commercial/Copyleft license categories listed above (the category, in lower case, and `added` will be added to the `factors` field).
+  * If the `old` file had at least one license and the `new` file has no licenses (`factors` will include `license info removed`).
+  * If the `old` file had no licenses and the `new` file has at least one license (`factors` will include `license info added`).
+  * If both the `old` and `new` file had at least one license and the license keys are not identical (e.g., the `old` file included an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license) (`factors` will include `license change`).
+  * If the `old` file does not contain, but the `new` file contains, any of the Commercial/Copyleft license categories listed above (`factors` will include, e.g., `proprietary free added`).
 
 ## Copyright Holder Additions and Changes
 
