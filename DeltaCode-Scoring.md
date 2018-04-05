@@ -42,7 +42,12 @@ Note that an `added` Delta object will have a `new` file but no `old` file, whil
 
 ## License Additions and Changes
 
-[coming . . .]
+Certain file-level changes involving the license-related information in a Delta object result in an increase in the object's score.
+* For an `added` Delta object, if the `new` file contains one or more licenses, the object's score will be increased.
+* A `modified` Delta object's score will be increased:
+  * If the `old` file had at least one license and the `new` file has no licenses.
+  * If the `old` file had no licenses and the `new` file has at least one license.
+  * If both the `old` and `new` file had at least one license and the license keys are not identical (e.g., the `old` file included an `mit` license and an `apache-2.0` license and the `new` file includes only an `mit` license).
 
 ## Copyright Holder Additions and Changes
 
