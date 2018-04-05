@@ -1,13 +1,26 @@
 ## Delta Objects
 
+### A File-Level Comparison of Two Codebases
+
 A Delta object represents the file-level comparison (i.e., the "delta") of two codebases, typically two versions of the same codebase, using ScanCode-generated `JSON` output files as input for the comparison process.  DeltaCode's naming convention treats one as the "new" codebase and the other as the "old" codebase depending on how the user constructs the command-line input, e.g.
 ```
 deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] [...]
 ```
 
-A DeltaCode codebase comparison results in a collection of Delta objects.  Each Delta object includes the following fields and values:
+A DeltaCode codebase comparison results in a collection of Delta objects, which can be characterized as follows:
+*  `added`: A file has been added to the `new` codebase`.
+*  `modified`: The file is contained in both the `new` and `old` codebase and has been modified.  This modification is demonstrated among other things by a change in the file's `sha1` attribute.
+*  `moved`: The file is contained in both the `new` and `old` codebase and has not been modified but has been moved.
+*  `removed`: A file has been removed from the `old` codebase.
+*  `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
 
-1. `factors`: One or more strings representing the factors that characterize the file-level comparison and resulting score, e.g., 
+As discussed below, each of these categories is assigned a score intended to convey its potential importance to a user's analysis of the changes between the `new` and `old` codebases.  Where the Delta object is `added` or `modified`
+
+### Delta Object Fields and Values
+
+Each Delta object includes the following fields and values:
+
+*  `factors`: One or more strings representing the factors that characterize the file-level comparison and resulting score, e.g., 
 ```
       "factors": [
         "added",
@@ -15,9 +28,9 @@ A DeltaCode codebase comparison results in a collection of Delta objects.  Each 
         "copyright info added"
       ],
 ```
-2. `score`: A number representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
-3. `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file (if any)* in the codebase designated by the user as `new`.
-4. `old`: The ScanCode-based file attributes for the file (if any)* in the codebase designated by the user as `old`.
+*  `score`: A number representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
+*  `new`: The ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file (if any)* in the codebase designated by the user as `new`.
+*  `old`: The ScanCode-based file attributes for the file (if any)* in the codebase designated by the user as `old`.
 
 Each Delta object will always have a `new` or an `old` file and often will have both.  For example:
 * `added` and `removed`: If a file has been added to the `new` codebase, the Delta object will contain the file attributes for the `new` file.  Since the file has been added, there is therefore no corresponding file in the `old` codebase, and the Delta object's value for the `old` file will be `null`.  Where a file has been removed from the `old` codebase, the Delta object will contain the file attributes for the `old` file and the value for the `new` file will be `null`.
