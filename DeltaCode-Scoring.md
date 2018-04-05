@@ -20,16 +20,17 @@ A DeltaCode codebase comparison results in a collection of Delta objects.  Each 
 4. `old`: The ScanCode-based file attributes for the file (if any)* in the codebase designated by the user as `old`.
 
 Each Delta object will always have a `new` or an `old` file and often will have both.  For example:
-* If a file has been added to the `new` codebase, the Delta object will contain the file attributes for the `new` file.  However, since the file has been added, and there is therefore no corresponding file in the `old` codebase, the Delta object's value for the `old` file will be `null`.
+* `added` and `removed`: If a file has been added to the `new` codebase, the Delta object will contain the file attributes for the `new` file.  Since the file has been added, there is therefore no corresponding file in the `old` codebase, and the Delta object's value for the `old` file will be `null`.  Where a file has been removed from the `old` codebase, the Delta object will contain the file attributes for the `old` file and the value for the `new` file will be `null`.
+* `modified`, `moved` and `unmodified`: [coming . . .]
 
 ## License Additions and Changes
 
-[Coming . . .]
+[coming . . .]
 
 ## Copyright Holder Additions and Changes
 
-[Coming . . .]
+[coming . . .]
 
 ## Moved, Removed and Unmodified
 
-[Coming . . .]
+[coming . . .]
