@@ -68,8 +68,8 @@ Each Delta object consists of four key/value pairs:
       ],
 ```
 * `score`: An integer representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.  For further details about the DeltaCode scoring system, see [DeltaCode Scoring](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring).
-* `new`: A 'File' object containing key/value pairs of certain ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file in the codebase designated by the user as `new`.  If the Delta object represents the removal of a file, the value of `new` will be `null`.
-* `old`: A 'File' object containing key/value pairs of certain ScanCode-based file attributes for the file in the codebase designated by the user as `old`.  If the Delta object represents the addition of a file, the value of `old` will be `null`.
+* `new`: A 'File' object containing key/value pairs of certain ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file in the codebase designated by the user as `new`.  If the Delta object represents the removal of a file (the `factors` value would be `removed`), the value of `new` will be `null`.
+* `old`: A 'File' object containing key/value pairs of certain ScanCode-based file attributes for the file in the codebase designated by the user as `old`.  If the Delta object represents the addition of a file (the `factors` value would be `added`), the value of `old` will be `null`.
 
 The `JSON` structure of a Delta object looks like this:
 ```
