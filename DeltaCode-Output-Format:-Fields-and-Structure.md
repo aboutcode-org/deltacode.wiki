@@ -2,14 +2,10 @@
 
 DeltaCode provides two output formats for the results of running a DeltaCode codebase comparison: `JSON` and `CSV`.  
 
-### JSON
-
 The default output format is `JSON`.  If the user does not include an output flag (`-j` or `--json-file`) followed by the path to the output file in the command-line input, the results of the DeltaCode comparison are displayed in the console.  The results are saved in a `.json` file if the user includes the `-j` or `--json-file` flag and the output file's path, e.g.
 ```
 deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] -j [path to the JSON output file]
 ```
-
-### CSV
 
 Once a user has generated a `JSON` output file with DeltaCode, he or she can also convert that `JSON` output to `CSV` format by running a command with this structure:
 ```
@@ -20,6 +16,84 @@ See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to
 ## Overall Structure
 
 ### JSON
+
+This is an example of an excerpt from the `JSON` output of a DeltaCode comparison of `zlib-1.2.11` and `zlib-1.2.9`:
+```
+{
+  "deltacode_notice": "Generated with DeltaCode and provided on an \"AS IS\" BASIS, WITHOUT WARRANTIES\nOR CONDITIONS OF ANY KIND, either express or implied. No content created from\nDeltaCode should be considered or used as legal advice. Consult an Attorney\nfor any legal advice.\nDeltaCode is a free software codebase-comparison tool from nexB Inc. and others.\nVisit https://github.com/nexB/deltacode/ for support and download.",
+  "deltacode_options": {
+    "new_scan_path": "C:/scans/zlib-1.2.11.json",
+    "old_scan_path": "C:/scans/zlib-1.2.9.json",
+    "--all-delta-types": false
+  },
+  "deltacode_version": "1.0.0.post49.e3ff7be",
+  "deltacode_errors": [],
+  "deltas_count": 40,
+  "deltas": [
+    {
+      "factors": [
+        "modified"
+      ],
+      "score": 20,
+      "new": {
+        "path": "trees.c",
+        "type": "file",
+        "name": "trees.c",
+        "size": 43761,
+        "sha1": "ab030a33e399e7284b9ddf9bba64d0dd2730b417",
+        "original_path": "zlib-1.2.11/trees.c",
+        "licenses": [
+          {
+            "key": "zlib",
+            "score": 60.0,
+            "short_name": "ZLIB License",
+            "category": "Permissive",
+            "owner": "zlib"
+          }
+        ],
+        "copyrights": [
+          {
+            "statements": [
+              "Copyright (c) 1995-2017 Jean-loup Gailly"
+            ],
+            "holders": [
+              "Jean-loup Gailly"
+            ]
+          }
+        ]
+      },
+      "old": {
+        "path": "trees.c",
+        "type": "file",
+        "name": "trees.c",
+        "size": 43774,
+        "sha1": "1a554d4edfaecfd377c71b345adb647d15ff7221",
+        "original_path": "zlib-1.2.9/trees.c",
+        "licenses": [
+          {
+            "key": "zlib",
+            "score": 60.0,
+            "short_name": "ZLIB License",
+            "category": "Permissive",
+            "owner": "zlib"
+          }
+        ],
+        "copyrights": [
+          {
+            "statements": [
+              "Copyright (c) 1995-2016 Jean-loup Gailly"
+            ],
+            "holders": [
+              "Jean-loup Gailly"
+            ]
+          }
+        ]
+      }
+    },
+. . .
+  ]
+}
+```
 
 [to come]
 
