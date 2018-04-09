@@ -18,6 +18,8 @@ See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to
 
 ### JSON
 
+#### Top-Level JSON
+
 At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
 * "deltacode_notice"
 * "deltacode_options"
@@ -27,6 +29,8 @@ At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
 * "deltas"
 
 [More to come -- flesh out the top-level fields.]
+
+#### Example of Detailed JSON output
 
 Last but not least, here's an abbreviated example of the detailed DeltaCode output in `JSON` format -- in this case, the `JSON` output of a DeltaCode comparison of `zlib-1.2.11` and `zlib-1.2.9`:
 ```
