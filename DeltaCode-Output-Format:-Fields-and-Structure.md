@@ -7,6 +7,12 @@ The default output format is `JSON`.  If the user does not include an output fla
 deltacode -n [path to the 'new' codebase] -o [path to the 'old' codebase] -j [path to the JSON output file]
 ```
 
+Once a user has generated a `JSON` output file with DeltaCode, he or she can also convert that `JSON` output to `CSV` format by running a command with this structure:
+```
+ python etc/scripts/json2csv.py [path to the JSON input file] [path to the CSV output file]
+```
+See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to-CSV-Conversion).
+
 ## Overall Structure
 
 ### JSON
