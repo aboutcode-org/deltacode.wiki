@@ -99,9 +99,36 @@ The `JSON` structure of a Delta object looks like this:
     }
 ```
 
+#### The File Object
+
+As you saw in the preceding section, the File object has the following `JSON` structure:
+```
+      {
+        "path": "",
+        "type": "",
+        "name": "",
+        "size": 0,
+        "sha1": "",
+        "original_path": "",
+        "licenses": [],
+        "copyrights": []
+      }
+```
+
+A File object consists of eight key/value pairs:
+* `path`: -- A string identifying the path to the file in question.  
+  * In processing the 'new' and 'old' codebases to be compared, DeltaCode may modify the codebases' respective file paths in order to properly align them for comparison purposes.  As a result, a File object's `path` value may differ to some extent from its `original_path` value (see below).
+* `type`: -- A string indicating whether the object is a `file` or a `directory`.
+* `name`: -- A string reflecting the name of the file.
+* `size`: -- An integer reflecting the size of the file in KB.
+* `sha1`: -- A string reflecting the file's sha1 value.
+* `original_path`: -- A string identifying the file's path as it exists in the codebase, prior to any processing by DeltaCode to modify the path for purposes of comparing the two codebases.
+* `licenses`: -- A list of License objects reflecting all licenses identified by ScanCode as associated with the file.  This list can be empty.
+* `copyrights`: -- A list of Copyright objects reflecting all copyrights identified by ScanCode as associated with the file.  This list can be empty.
+
 #### Example of Detailed JSON output
 
-Last but not least, here's an abbreviated example of the detailed DeltaCode output in `JSON` format -- in this case, the `JSON` output of a DeltaCode comparison of `zlib-1.2.11` and `zlib-1.2.9`:
+Here is an example of the detailed DeltaCode output in `JSON` format displaying one Delta object in the `deltas` key/value pair -- in this case, an excerpt from the `JSON` output of a DeltaCode comparison of `zlib-1.2.11` and `zlib-1.2.9`:
 ```
 {
   "deltacode_notice": "Generated with DeltaCode and provided on an \"AS IS\" BASIS, WITHOUT WARRANTIES\nOR CONDITIONS OF ANY KIND, either express or implied. No content created from\nDeltaCode should be considered or used as legal advice. Consult an Attorney\nfor any legal advice.\nDeltaCode is a free software codebase-comparison tool from nexB Inc. and others.\nVisit https://github.com/nexB/deltacode/ for support and download.",
@@ -181,4 +208,11 @@ Last but not least, here's an abbreviated example of the detailed DeltaCode outp
 
 ### CSV
 
-[to come]
+Compared with DeltaCode's `JSON` output, the `CSV` output is relatively simple, comprising the following fields as column headers, with each row representing one Delta object:
+* `Score` -- An integer representing the magnitude/importance of the file-level change.
+* `Factors` -- A list of one or more strings representing the factors that characterize the file-level comparison and are used to calculate the resulting score.
+* `Path` -- A string identifying the file's path in the 'new' codebase unless the Delta object reflects a `removed` file, in which case the string identifies the file's path in the 'old' codebase.  As noted above, this path may vary to some extent from the file's actual path in its codebase as a result of DeltaCode processing for codebase comparison purposes.
+* `Name` -- A string reflecting the file's name in the 'new' codebase unless the Delta object reflects a `removed` file, in which case the string reflects the file's name in the 'old' codebase.
+* `Type` -- A string reflecting the file's type ('file' or 'directory') in the 'new' codebase unless the Delta object reflects a `removed` file, in which case the string reflects the file's type in the 'old' codebase.
+* `Size` -- An integer reflecting the file's size in KB in the 'new' codebase unless the Delta object reflects a `removed` file, in which case the string reflects the file's size in the 'old' codebase.
+* `Old Path` -- A string reflecting the file's path in the 'old' codebase if the Delta object reflects a `moved` file.  If the Delta object does not involve a `moved` file, this field is empty.  As with the `Path` field/column header above, this path may differ to some extent from the file's actual path in its codebase due to DeltaCode processing for codebase comparison purposes.
