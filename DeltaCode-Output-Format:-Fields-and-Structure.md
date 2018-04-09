@@ -18,7 +18,17 @@ See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to
 
 ### JSON
 
-This is an example of an excerpt from the `JSON` output of a DeltaCode comparison of `zlib-1.2.11` and `zlib-1.2.9`:
+At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
+* "deltacode_notice"
+* "deltacode_options"
+* "deltacode_version"
+* "deltacode_errors"
+* "deltas_count"
+* "deltas"
+
+[More to come -- flesh out the top-level fields.]
+
+Last but not least, here's an abbreviated example of the detailed DeltaCode output in `JSON` format.  This is an example of an excerpt from the `JSON` output of a DeltaCode comparison of `zlib-1.2.11` and `zlib-1.2.9`:
 ```
 {
   "deltacode_notice": "Generated with DeltaCode and provided on an \"AS IS\" BASIS, WITHOUT WARRANTIES\nOR CONDITIONS OF ANY KIND, either express or implied. No content created from\nDeltaCode should be considered or used as legal advice. Consult an Attorney\nfor any legal advice.\nDeltaCode is a free software codebase-comparison tool from nexB Inc. and others.\nVisit https://github.com/nexB/deltacode/ for support and download.",
@@ -91,7 +101,7 @@ This is an example of an excerpt from the `JSON` output of a DeltaCode compariso
         ]
       }
     },
-. . .
+    [additional Delta objects if any]
   ]
 }
 ```
