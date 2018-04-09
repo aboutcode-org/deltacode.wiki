@@ -22,13 +22,18 @@ See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to
 
 At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
 * `deltacode_notice` -- The terms under which the DeltaCode output is provided.
+
 * `deltacode_options` -- This field consists of a `JSON` object containing three key/value pairs:
   * `new_scan_path` -- The path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'new' codebase.
   * `old_scan_path` -- The path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'old' codebase.
   * `--all-delta-types` -- A `true` or `false` value.  A `true` value indicates that the user's command-line input has included the `-a` or `--all-delta-types` flag, in which case the DeltaCode output -- in the `deltas` field described below -- will include details for unmodified files as well as all changed files.  If the user does not include the `-a` or `--all-delta-types` flag, the value will be `false` and unmodified files will be omitted from the DeltaCode output.
+
 * `deltacode_version`
+
 * `deltacode_errors`
+
 * `deltas_count`
+
 * `deltas`
 
 [More to come -- flesh out the top-level fields.]
