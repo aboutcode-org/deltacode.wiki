@@ -13,6 +13,7 @@ Once a user has generated a `JSON` output file with DeltaCode, he or she can als
 ```
 See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to-CSV-Conversion).
 
+
 ## Overall Structure
 
 ### JSON
