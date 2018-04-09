@@ -21,12 +21,15 @@ See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to
 #### Top-Level JSON
 
 At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
-* "deltacode_notice"
-* "deltacode_options"
-* "deltacode_version"
-* "deltacode_errors"
-* "deltas_count"
-* "deltas"
+* `deltacode_notice` -- The terms under which the DeltaCode output is provided.
+* `deltacode_options` -- This field consists of a `JSON` object containing three key/value pairs:
+  * `new_scan_path` -- The path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'new' codebase.
+  * `old_scan_path` -- The path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'old' codebase.
+  * `--all-delta-types` -- A `true` or `false` value.  [explain briefly]
+* `deltacode_version`
+* `deltacode_errors`
+* `deltas_count`
+* `deltas`
 
 [More to come -- flesh out the top-level fields.]
 
