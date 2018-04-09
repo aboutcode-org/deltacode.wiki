@@ -34,9 +34,7 @@ At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
 
 * `deltas_count` -- An integer representing the number of `Delta` objects -- the file-level comparisons of the two codebases -- contained in the DeltaCode output.  If the user's command-line input does not include the `-a` or `--all-delta-types` flag (see the discussion above of the `--all-delta-types` field/key), the DeltaCode output will omit details for unmodified files and consequently the `deltas_count` field will not include unmodified files.
 
-* `deltas`
-
-[More to come -- flesh out the top-level fields.]
+* `deltas` -- [coming next]
 
 #### Example of Detailed JSON output
 
