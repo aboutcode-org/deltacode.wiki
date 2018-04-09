@@ -34,7 +34,23 @@ At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
 
 * `deltas_count` -- An integer representing the number of `Delta` objects -- the file-level comparisons of the two codebases -- contained in the DeltaCode output.  If the user's command-line input does not include the `-a` or `--all-delta-types` flag (see the discussion above of the `--all-delta-types` field/key), the DeltaCode output will omit details for unmodified files and consequently the `deltas_count` field will not include unmodified files.
 
-* `deltas` -- [coming next]
+* `deltas` -- A list of 'Delta' objects, each of which represents the file-level comparison (i.e., the "delta") of the 'new' and 'old' codebases.
+
+#### The Delta Object
+
+A Delta object consists of four key/value pairs:
+
+* `factors`: A list of one or more strings representing the factors that characterize the file-level comparison and are used to calculate the resulting score, e.g.:
+```
+      "factors": [
+        "added",
+        "license info added",
+        "copyright info added"
+      ],
+```
+* `score`: An integer representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
+* `new`: An object containing key/value pairs of certain ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file in the codebase designated by the user as `new`.  If the Delta object represents the removal of a file, the value of `new` will be `null`.
+* `old`: An object containing key/value pairs of certain ScanCode-based file attributes for the file in the codebase designated by the user as `old`.  If the Delta object represents the addition of a file, the value of `old` will be `null`.
 
 #### Example of Detailed JSON output
 
