@@ -34,7 +34,7 @@ At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
 
 * `deltas_count` -- An integer representing the number of `Delta` objects -- the file-level comparisons of the two codebases -- contained in the DeltaCode output.  If the user's command-line input does not include the `-a` or `--all-delta-types` flag (see the discussion above of the `--all-delta-types` field/key), the DeltaCode output will omit details for unmodified files and consequently the `deltas_count` field will not include unmodified files.
 
-* `deltas` -- A list of 'Delta' objects, each of which represents the file-level comparison (i.e., the "delta") of the 'new' and 'old' codebases.
+* `deltas` -- A list of 'Delta' objects, each of which represents the file-level comparison (i.e., the "delta") of the 'new' and 'old' codebases.  The Delta object is discussed in further detail in the next section.
 
 #### The Delta Object
 
@@ -48,7 +48,7 @@ A Delta object consists of four key/value pairs:
         "copyright info added"
       ],
 ```
-* `score`: An integer representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.
+* `score`: An integer representing the magnitude/importance of the file-level change -- the higher the `score`, the greater the change.  For further details about the DeltaCode scoring system, see [DeltaCode Scoring](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring).
 * `new`: An object containing key/value pairs of certain ScanCode-based file attributes (`path`, `licenses`, `copyrights` etc.) for the file in the codebase designated by the user as `new`.  If the Delta object represents the removal of a file, the value of `new` will be `null`.
 * `old`: An object containing key/value pairs of certain ScanCode-based file attributes for the file in the codebase designated by the user as `old`.  If the Delta object represents the addition of a file, the value of `old` will be `null`.
 
@@ -131,8 +131,6 @@ Last but not least, here's an abbreviated example of the detailed DeltaCode outp
   ]
 }
 ```
-
-[to come]
 
 ### CSV
 
