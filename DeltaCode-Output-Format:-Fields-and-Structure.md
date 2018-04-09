@@ -21,18 +21,18 @@ See also [JSON to CSV Conversion](https://github.com/nexB/deltacode/wiki/JSON-to
 #### Top-Level JSON
 
 At the top level, DeltaCode's `JSON` output comprises the following fields/keys:
-* `deltacode_notice` -- The terms under which the DeltaCode output is provided.
+* `deltacode_notice` -- A string of the terms under which the DeltaCode output is provided.
 
 * `deltacode_options` -- This field consists of a `JSON` object containing three key/value pairs:
-  * `new_scan_path` -- The path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'new' codebase.
-  * `old_scan_path` -- The path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'old' codebase.
+  * `new_scan_path` -- A string identifying the path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'new' codebase.
+  * `old_scan_path` -- A string identifying the path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'old' codebase.
   * `--all-delta-types` -- A `true` or `false` value.  A `true` value indicates that the user's command-line input has included the `-a` or `--all-delta-types` flag, in which case the DeltaCode output -- in the `deltas` field described below -- will include details for unmodified files as well as all changed files.  If the user does not include the `-a` or `--all-delta-types` flag, the value will be `false` and unmodified files will be omitted from the DeltaCode output.
 
-* `deltacode_version`
+* `deltacode_version` -- A string representing the version of DeltaCode on which the codebase comparison was run.
 
-* `deltacode_errors`
+* `deltacode_errors` -- A list of one or more strings identifying errors that occurred during the codebase-comparison process.  (This list will usually be empty.)
 
-* `deltas_count`
+* `deltas_count` -- An integer representing the number of `Delta` objects -- the file-level comparisons of the two codebases -- contained in the DeltaCode output.  If the user's command-line input does not include the `-a` or `--all-delta-types` flag (see the discussion above of the `--all-delta-types` field/key), the DeltaCode output will omit details for unmodified files and consequently the `deltas_count` field will not include unmodified files.
 
 * `deltas`
 
