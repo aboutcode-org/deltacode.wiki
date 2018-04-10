@@ -209,7 +209,7 @@ Here is an example of the detailed DeltaCode output in `JSON` format displaying 
 
 ### CSV
 
-Compared with DeltaCode's `JSON` output, the `CSV` output is relatively simple, comprising the following fields as column headers, with each row representing one Delta object:
+Compared with DeltaCode's `JSON` output, the `CSV` output is relatively simple, comprising the following seven fields as column headers, with each row representing one Delta object:
 * `Score` -- An integer representing the magnitude/importance of the file-level change.
 * `Factors` -- One or more strings -- with no comma or other separators -- representing the factors that characterize the file-level comparison and are used to calculate the resulting score.
 * `Path` -- A string identifying the file's path in the 'new' codebase unless the Delta object reflects a `removed` file, in which case the string identifies the file's path in the 'old' codebase.  As noted above, this path may vary to some extent from the file's actual path in its codebase as a result of DeltaCode processing for codebase comparison purposes.
