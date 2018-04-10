@@ -24,8 +24,8 @@ DeltaCode's `JSON` output comprises the following six fields/keys and values at 
 * `deltacode_notice` -- A string of the terms under which the DeltaCode output is provided.
 
 * `deltacode_options` -- A `JSON` object containing three key/value pairs:
-  * `new_scan_path` -- A string identifying the path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'new' codebase.
-  * `old_scan_path` -- A string identifying the path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'old' codebase.
+  * `--new` -- A string identifying the path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'new' codebase.
+  * `--old` -- A string identifying the path to the `JSON` file containing the ScanCode output of the codebase the user wants DeltaCode to treat as the 'old' codebase.
   * `--all-delta-types` -- A `true` or `false` value.  
     * This value will be `true` if the command-line input includes the `-a` or `--all-delta-types` flag, in which case the `deltas` field described below will include details for unmodified files as well as all changed files.  
     * If the user does not include the `-a` or `--all-delta-types` flag, the value will be `false` and unmodified files will be omitted from the DeltaCode output.
@@ -44,8 +44,8 @@ This is the top-level `JSON` structure of the key/value pairs described above:
 {
   "deltacode_notice": "",
   "deltacode_options": {
-    "new_scan_path": "",
-    "old_scan_path": "",
+    "--new": "",
+    "--old": "",
     "--all-delta-types": false
   },
   "deltacode_version": "",
@@ -134,8 +134,8 @@ Here is an example of the detailed DeltaCode output in `JSON` format displaying 
 {
   "deltacode_notice": "Generated with DeltaCode and provided on an \"AS IS\" BASIS, WITHOUT WARRANTIES\nOR CONDITIONS OF ANY KIND, either express or implied. No content created from\nDeltaCode should be considered or used as legal advice. Consult an Attorney\nfor any legal advice.\nDeltaCode is a free software codebase-comparison tool from nexB Inc. and others.\nVisit https://github.com/nexB/deltacode/ for support and download.",
   "deltacode_options": {
-    "new_scan_path": "C:/scans/zlib-1.2.11.json",
-    "old_scan_path": "C:/scans/zlib-1.2.9.json",
+    "--new": "C:/scans/zlib-1.2.11.json",
+    "--old": "C:/scans/zlib-1.2.9.json",
     "--all-delta-types": false
   },
   "deltacode_version": "1.0.0.post49.e3ff7be",
