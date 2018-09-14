@@ -1,3 +1,23 @@
+```
+Usage: deltacode [OPTIONS]
+
+  Identify the changes that need to be made to the 'old' scan file (-o or --old)
+  in order to generate the 'new' scan file (-n or --new).  Write the results to 
+  a .json file (-j or --json-file) at a user-designated location.  If no file 
+  option is selected, print the JSON results to the console.
+
+Options:
+  -h, --help                Show this message and exit.
+  --version                 Show the version and exit.
+  -n, --new PATH            Identify the path to the "new" scan file [required]
+  -o, --old PATH            Identify the path to the "old" scan file [required]
+  -j, --json-file FILENAME  Identify the path to the .json output file
+  -a, --all-delta-types     Include unmodified files as well as all changed 
+                            files in the .json output.  If not selected, only 
+                            changed files are included.
+
+```
+
 ## Output Formats
 
 DeltaCode provides two output formats for the results of a DeltaCode codebase comparison: `JSON` and `CSV`.  
