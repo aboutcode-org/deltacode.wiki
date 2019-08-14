@@ -20,6 +20,8 @@ In descending order of importance, the categories are:
 4. `removed`: A file has been removed from the `old` codebase.
 5. `unmodified`: The file is contained in both the `new` and `old` codebase and has not been modified or moved.
 
+Note: Files are determined to be Moved by looping thru the `added` and `removed` Delta objects and checking their sha1 values.
+
 The score of a Delta object characterized as `added` or `modified` may be increased based on the detection of license- and/or copyright-related changes.  See [License Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#license-additions-and-changes) and [Copyright Holder Additions and Changes](https://github.com/nexB/deltacode/wiki/DeltaCode-Scoring#copyright-holder-additions-and-changes) below.  
 
 ### Delta Object Fields and Values
