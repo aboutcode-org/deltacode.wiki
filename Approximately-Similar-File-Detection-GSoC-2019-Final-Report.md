@@ -31,4 +31,4 @@ I have completed all the tasks that were in the scope of this GSoC project.
 * [DeltaCode](https://github.com/nexB/deltacode)
 
 ---
-I’ve had a wonderful time during these 3 months and have learned plenty of things. I would really like to thank [@pombredanne](https://github.com/pombredanne), [@majurg](https://github.com/majurg), and [@JonoYang](https://github.com/JonoYang) for their constant support throughout the journey. From good job claps to nit-picky constructive code-reviews, I enjoyed every bit of this GSoC project.
+I’ve had a wonderful time during these three months and have learned plenty of things. I would really like to thank [@pombredanne](https://github.com/pombredanne), [@majurg](https://github.com/majurg), and [@JonoYang](https://github.com/JonoYang) for their constant support throughout the journey. From good job claps to nit-picky constructive code-reviews, I enjoyed every bit of this GSoC project.
