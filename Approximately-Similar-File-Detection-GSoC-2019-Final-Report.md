@@ -13,6 +13,7 @@ DeltaCode is a tool to compare and report scan differences. It takes JSON files 
 * The strictness of near-duplicates should be noted and adjusted by a threshold variable.
 
 ## 3. The Project
+* Addition of new fingerprint plugin.
 * Implementation and integration of the fingerprint generation algorithm in the ScanCode Toolkit codebase.
 * Implementation of distance finding algorithm between the files and process them further in the DeltaCode codebase. 
 * Integration of fingerprint field in the JSON file to compare the deltas and provide them with appropriate scores.
@@ -21,6 +22,8 @@ DeltaCode is a tool to compare and report scan differences. It takes JSON files 
 I have completed all the tasks that were in the scope of this GSoC project.
 
 ## 4. Pull Requests
+* https://github.com/nexB/scancode-toolkit/pull/1576
+  [Closed as something went wrong while rebasing]
 * https://github.com/nexB/scancode-toolkit/pull/1651 [Merged]
 * https://github.com/nexB/deltacode/pull/128
 
