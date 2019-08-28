@@ -25,7 +25,7 @@ I have completed all the tasks that were in the scope of this GSoC project.
 * https://github.com/nexB/scancode-toolkit/pull/1576
   [Closed as something went wrong while rebasing]
 * https://github.com/nexB/scancode-toolkit/pull/1651 [Merged]
-* https://github.com/nexB/deltacode/pull/128
+* https://github.com/nexB/deltacode/pull/128 [Merged]
 
 ## 5. Links
 * [Project Details](https://summerofcode.withgoogle.com/projects/#6422961651712000)
