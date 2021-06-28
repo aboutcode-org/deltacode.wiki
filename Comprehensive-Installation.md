@@ -1,7 +1,7 @@
 Comprehensive Installation                                                                   
 ==========================                                                                   
-DeltaCode requires Python 2.7.x and is tested on Linux, Mac, and Windows.                     
-Make sure Python 2.7 is installed first.                                                     
+DeltaCode requires Python 3.6+ and is tested on Linux, Mac, and Windows.                     
+Make sure Python 3.6 is installed first.                                                     
                                                                                              
 System Requirements                                                                          
 -------------------                                                                          
@@ -22,8 +22,8 @@ DeltaCode needs a Python 2.7 interpreter.
                                                                                              
 - **On Linux**:                                                                              
                                                                                              
-Use your package manager to install `python2.7`.                                           
-If Python 2.7 is not available from your package manager, you must compile it from sources.
+Use your package manager to install `python3.6`.                                           
+If Python 3.6 is not available from your package manager, you must compile it from sources.
                                                                                              
 For instance, visit https://github.com/dejacode/about-code-tool/wiki/BuildingPython27OnCentos6
 for instructions to compile Python from sources on Centos.                                 
@@ -31,11 +31,11 @@ for instructions to compile Python from sources on Centos.
 
 - **On Windows**:                                                                            
                                                                                              
-  Use the Python 2.7 32-bit (e.g. the Windows x86 MSI installer) for X86 regardless of whether you run Windows
+  Use the Python 3.6 32-bit (e.g. the Windows x86 MSI installer) for X86 regardless of whether you run Windows
   on 32-bit or 64-bit. **DO NOT USE Python X86_64 installer** even if you run 64 bit Windows.
                                                                                              
   Download Python from this url:                                                             
-  https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi                                 
+  https://www.python.org/downloads/windows/                                 
                                                                                              
   Install Python on the c: drive and use all default installer options.                      
   See the Windows installation section for more installation details.                        
@@ -44,7 +44,7 @@ for instructions to compile Python from sources on Centos.
 - **On Mac**:                                                                                
                                                                                              
   Download and install Python from this url:                                                 
-  https://www.python.org/ftp/python/2.7.14/python-2.7.14-macosx10.6.pkg
+  https://www.python.org/downloads/mac-osx/
 
 
 Installation on Linux and Mac                                                                
