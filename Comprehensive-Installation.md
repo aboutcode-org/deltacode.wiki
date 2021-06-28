@@ -18,7 +18,7 @@ DeltaCode will run best with a modern X86 processor and at least 1GB of RAM and 
 Prerequisites                                                                                
 -------------                                                                                
                                                                                              
-DeltaCode needs a Python 2.7 interpreter.                                                     
+DeltaCode needs a Python 3.6+ interpreter.                                                     
                                                                                              
 - **On Linux**:                                                                              
                                                                                              
