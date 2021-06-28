@@ -30,7 +30,7 @@ We use pytest to run the tests: call the `py.test` script to run the whole test 
 
 If you are running from a fresh git clone and you run `./configure` and then `source bin/activate` the `py.test` command will be available in your path. 
 
-Alternatively if you have already configured but are not in an activated "virtualenv" the `py.test` command is available under `<root of your checkout>/bin/py.test`
+Alternatively, if you have already configured but are not in an activated "virtualenv" the `py.test` command is available under `<root of your checkout>/bin/py.test`
 
 (Note: paths here are for POSIX, but mostly the same applies to Windows)
 
@@ -40,9 +40,12 @@ We typically run the tests in verbose mode with `py.test -vvs -n4`
 
 See also https://docs.pytest.org for details or use the `py.test -h` command to show the many other options available.
 
-One useful option is to run a select subset of the test functions matching a pattern with the `-k` option for instance: `py.test -vvs -k tcpdump` would only run test functions that contain the string "tcpdump" in their name or their class name or module name .
+One useful option is to run a select subset of the test functions matching a pattern with the `-k` option for instance: `py.test -vvs -k tcpdump` would only run test functions that contain the string "tcpdump" in their name or their class name or module name.
 
 Another useful option after a test run with some failures is to re-run only the failed tests  with the `--lf` option for instance: `py.test -vvs --lf` would only run only test functions that failed in the previous run.
+
+Alternatively, if you want to run a single test(let's assume the test is in the file `test_cli.py` having the module as `TestCLI` and the test function as `test_help`) you can use
+`py.test tests/test_cli.py::TestCLI::test_help`
 
 
 ### pip requirements and the configure script
